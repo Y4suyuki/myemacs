@@ -190,6 +190,10 @@
 
     (exec-path-from-shell-initialize)))
 
+(use-package envrc
+  :ensure t
+  :hook (after-init . envrc-global-mode))
+
 (use-package ox-zola
   :vc (:url "https://github.com/gicrisf/ox-zola"
             :rev :newest
