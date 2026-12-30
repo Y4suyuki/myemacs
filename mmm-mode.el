@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package mmm-mode
   :ensure t
   :config

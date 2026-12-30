@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun beacon-off ()
   "beacon mode off"
   (beacon-mode 0))

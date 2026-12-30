@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun get-api-key (hostname)
   "Retrieve API key for HOSTNAME from auth-source (usually ~/.authinfo).
 The function searches for an entry with the specified HOSTNAME and

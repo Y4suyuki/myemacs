@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; Org mode setting
 
 (defun my/set-org-face-attributes ()

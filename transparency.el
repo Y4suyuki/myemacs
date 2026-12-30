@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun toggle-transparency ()
   "toggle transparency"
   (interactive)
