@@ -1,4 +1,4 @@
-;; init.el --- My Emacs configuration
+;; init.el --- My Emacs configuration -*- lexical-binding: t; -*-
 
 (defvar bootstrap-version)
 (let ((bootstrap-file

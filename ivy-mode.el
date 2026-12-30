@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; https://github.com/abo-abo/swiper
 (use-package swiper)
 

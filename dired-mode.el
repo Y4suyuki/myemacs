@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun my-dired-mode-setup()
   (dired-hide-details-mode 1))
 
